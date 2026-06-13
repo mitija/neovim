@@ -15,14 +15,12 @@ vim.opt.foldlevelstart = 99
 vim.opt.foldminlines = 1
 vim.opt.foldnestmax = 3
 
--- Show diagnostics in a floating window on cursor hold
-vim.api.nvim_create_autocmd("CursorHold", {
-  callback = function()
-    local diagnostics = vim.diagnostic.get(0, { lnum = vim.fn.line('.') - 1 })
-    if diagnostics and diagnostics[1] then
-      vim.api.nvim_echo({{diagnostics[1].message, "WarningMsg"}}, false, {})
-    end
-  end
+vim.diagnostic.config({
+  virtual_text = true,
+  float = { border = "rounded", source = true },
+  underline = true,
+  signs = true,
+  update_in_insert = false,
 })
 
 require("keymaps")

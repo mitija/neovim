@@ -1,1 +1,7 @@
-vim.keymap.set('n', '<Leader>f', ":Neotree toggle<CR>", { noremap = true, silent = true })
+vim.keymap.set('n', '<C-h>', '<C-w>h', { desc = "Window left" })
+vim.keymap.set('n', '<C-j>', '<C-w>j', { desc = "Window down" })
+vim.keymap.set('n', '<C-k>', '<C-w>k', { desc = "Window up" })
+vim.keymap.set('n', '<C-l>', '<C-w>l', { desc = "Window right" })
+vim.keymap.set('n', '<leader>bn', ':bnext<CR>', { silent = true, desc = "Next buffer" })
+vim.keymap.set('n', '<leader>bp', ':bprevious<CR>', { silent = true, desc = "Previous buffer" })
+vim.keymap.set('n', '<leader>bd', ':bdelete<CR>', { silent = true, desc = "Delete buffer" })
