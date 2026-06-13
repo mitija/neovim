@@ -4,7 +4,7 @@ return {
   opts = {
     preset = "lazy",
     heading = {
-      icons = { "# ", "## ", "### ", "#### ", "##### ", "###### " },
+      icons = { "① ", "② ", "③ ", "④ ", "⑤ ", "⑥ " },
     },
     code = {
       language_icon = false,
